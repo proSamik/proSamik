@@ -2,12 +2,10 @@
 
 <div align="center">
 
-<h3 align="center"><strong>AI dimnished the only moat I had (Code & Debugging) 🥲</strong></h3>
-<h3 align="center"><strong>So, making Agents write Code and learning to build a distribution channel to become future proof 🙂</strong></h3>
-<h3 align="center"><strong>Btw, few things I am proud of- </strong></h3>
+<h3 align="center"><strong>Doing Cool things!!</strong></h3>
 
 <p align="center">
-  <a href="https://subclip.app" target="_blank">AI Video Editor (Made $1,500 in sales)</a> <br>
+  <a href="https://subclip.app" target="_blank">AI Video Editor (Made $1,700 in sales)</a> <br>
   <a href="https://grablink.xyz" target="_blank">Capture Leads with Analytics (Made $0)</a> <br>
   <a href="https://mapyourideas.com" target="_blank">AI Powered Brain Map (Made $28)</a> <br>
   <a href="https://github.com" target="_blank">GithubMe- Markdown to landing Page (Made $0)</a> <br>
